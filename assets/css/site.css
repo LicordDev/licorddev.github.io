@@ -26,7 +26,6 @@ section[id], footer[id], #trailer { scroll-margin-top: 85px; }
 .site-header { position: sticky; top: 0; z-index: 2; background: #100e10f2; border-bottom: 1px solid var(--line); }
 .header-inner { min-height: 72px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; }
 .brand { width: fit-content; display: inline-flex; align-items: center; font-size: 1.3rem; font-weight: 850; letter-spacing: -.055em; }
-.brand span:last-child { color: var(--accent); }
 .brand-icon { width: 32px; height: 32px; margin-right: 10px; border: 1px solid #408880; border-radius: 5px; }
 nav { display: flex; gap: clamp(16px, 3vw, 42px); }
 nav a, .header-social { font-size: .875rem; font-weight: 650; transition: color .2s; }
