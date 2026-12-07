@@ -134,3 +134,12 @@ body:has(.viewer[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
+
+.game-links { display: flex; flex-wrap: wrap; column-gap: 20px; }
+.policy { max-width: 70ch; scroll-margin-top: 105px; }
+.policy h1 { width: auto; font-size: clamp(2.75rem, 7vw, 4.9rem); }
+.policy-date, .policy section p { color: var(--muted); }
+.policy-date time { margin-inline-start: .4em; }
+.policy section { margin-top: 28px; }
+.policy section:first-of-type { margin-top: 38px; border-top: 1px solid var(--line); padding-top: 28px; }
+.policy h2 { font-size: clamp(1.35rem, 3vw, 1.75rem); line-height: 1.2; letter-spacing: -.035em; margin-bottom: 8px; }
